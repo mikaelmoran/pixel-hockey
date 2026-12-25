@@ -51,7 +51,7 @@ Eight teams, two groups, semifinals and a final. The standings hang on the wall,
 
 Pro unlocks all 16 teams, tournaments and your own team. The key is permanent, works on two Macs and needs no account.
 
-**[Buy Pro – 29 kr](https://buy.polar.sh/polar_cl_Wr74VLEeQ6vZoAafuO70EejoSOlk8Xow5tMJw3pvwly)** – your key is sent by email right after purchase.
+**[Buy Pro – $2.99 / €2.99 / 29 kr](https://buy.polar.sh/polar_cl_Wr74VLEeQ6vZoAafuO70EejoSOlk8Xow5tMJw3pvwly)** – your key is sent by email right after purchase.
 
 1. Install the free version and open Options in System Settings > Screen Saver.
 2. Paste your key (it starts with `PUCK-`). The Mac is activated right away.
