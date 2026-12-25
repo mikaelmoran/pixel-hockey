@@ -58,6 +58,8 @@ Pro unlocks all 16 teams, tournaments and your own team. The key is permanent, w
 
 Getting a new Mac? Click **Deactivate…** under Options on the old one, or deactivate it in the [customer portal](https://polar.sh/moran-software/portal), then paste the key on the new Mac.
 
+Pro needs an internet connection at least once every 30 days.
+
 ## Privacy
 
 - With a Pro key, the app sends a Mac ID to Polar when you activate and about once a day after that, together with your key, so the key works on at most two Macs. When you activate, it also sends your Mac's name and the app version. The Mac ID is a short code calculated from your Mac's hardware ID, which cannot be read back from it. Without Pro, nothing about your Mac is sent to Polar.
